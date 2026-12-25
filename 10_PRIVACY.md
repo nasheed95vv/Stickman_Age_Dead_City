@@ -8,4 +8,4 @@ At the first launch the game asks for your age. The answer is stored only on you
 
 Game progress is stored on your device. The developer does not run servers that receive your data.
 
-Contact: <your e-mail>
+Contact: ra1111vvhh@gmail.com
